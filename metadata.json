@@ -1,0 +1,6 @@
+{
+  "name": "Multitarefa e Tela Dividida",
+  "description": "Monitore aplicativos em segundo plano, use o simulador de tela dividida e aprenda a fixar aplicativos nas barras de navegação do celular.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
